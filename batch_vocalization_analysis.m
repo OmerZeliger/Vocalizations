@@ -1,5 +1,4 @@
 % set up directory paths
-% TODO: add ops.gainAdj and ops.clip
 homebase = fileparts(which("batch_vocalization_analysis.m"));
 ratLogPath = fullfile(homebase,"Vocalization_recording_data.xlsx");
 ratInfo = readtable(ratLogPath);
